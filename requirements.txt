@@ -1,0 +1,12 @@
+# Versions this project is tested against.
+faster-whisper==1.2.1
+scenedetect[opencv]==0.7.1
+opencv-python-headless==5.0.0.93
+pydantic==2.13.4
+typer==0.27.1
+rich==15.0.0
+httpx==0.28.1
+srt==3.5.3
+
+# dev
+pytest==9.1.1
